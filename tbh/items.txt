@@ -1,0 +1,4 @@
+# Item IDs to inject — one per line. Lines starting with # are ignored.
+# Edit this file before starting. IDs are Steam itemdefid values found in-game.
+425041
+425042

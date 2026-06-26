@@ -1,0 +1,35 @@
+{
+  "listen_port": 8877,
+  "only_post": true,
+  "require_boxes_marker": true,
+  "url_contains": [
+    "/backend-function/base/v1"
+  ],
+  "specific_queue_rules": [
+    {
+      "enabled": true,
+      "name": "White box",
+      "item_id": 910801,
+      "replacement_reward_item_ids": [
+        425042
+ ]
+    },
+    {
+      "enabled": true,
+      "name": "Blue box",
+      "item_id": 920801,
+      "replacement_reward_item_ids": [
+        425042
+      ]
+    }
+  ],
+  "range_replacement": {
+    "enabled": true,
+    "name": "Range replacement",
+    "match_min_item_id": 300000,
+    "match_max_item_id": 950000,
+    "replacement_reward_item_ids": [
+      425042
+    ]
+  }
+}
